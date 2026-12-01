@@ -1,6 +1,6 @@
 # bend-ta
 
-Technical analysis indicators for Bend, with batch and streaming APIs.
+Technical analysis for Bend.
 
 ## Use
 
